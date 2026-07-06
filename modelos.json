@@ -1,0 +1,19 @@
+{
+  "papeis": {
+    "flash": "gemini-3.5-flash",
+    "pro": "gemini-3.1-pro-preview"
+  },
+  "default": "gemini-3.1-pro-preview",
+  "disponiveis": [
+    { "id": "gemini-3.5-flash",       "label": "Gemini Flash",    "provider": "gemini", "badge": "rápido"  },
+    { "id": "gemini-3.1-pro-preview", "label": "Gemini Pro",      "provider": "gemini", "badge": "robusto" },
+    { "id": "claude-sonnet-5",        "label": "Claude Sonnet 5", "provider": "claude", "badge": "robusto" },
+    { "id": "claude-opus-4-8",        "label": "Claude Opus 4.8", "provider": "claude", "badge": "máx"     }
+  ],
+  "aliases": {
+    "gemini-3-flash-preview": "gemini-3.5-flash",
+    "claude-sonnet-4-6": "claude-sonnet-5",
+    "claude-opus-4-7": "claude-opus-4-8",
+    "claude-opus-4-6": "claude-opus-4-8"
+  }
+}
